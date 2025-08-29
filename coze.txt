@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Coze Chat</title>
+    <script src="https://sf-cdn.coze.com/obj/unpkg-va/flow-platform/chat-app-sdk/1.2.0-beta.6/libs/oversea/index.js"></script>
+  </head>
+  <body>
+    <div id="chat"></div>
+    <script>
+      new CozeWebSDK.WebChatClient({
+        config: { bot_id: '7543536001751597063' }, // thay bot_id của bạn
+        componentProps: { title: 'Coze' },
+        auth: {
+          type: 'token',
+          token: 'pat_********', // thay token thật
+          onRefreshToken: function () {
+            return 'pat_********'
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
